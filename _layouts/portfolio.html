@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="{{ site.locale | default: 'zh-CN' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <link rel="icon" href="{{ '/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到正文</a>
+  <header class="site-header">
+    <div class="site-shell header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <span class="brand-mark" aria-hidden="true">杨</span>
+        <span>{{ site.name }}</span>
+      </a>
+      <nav class="site-nav" aria-label="网站导航">
+        {% for item in site.data.navigation.main %}
+        <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+  {% if page.portfolio_home %}
+  <main id="main-content" class="site-shell home-content" tabindex="-1">
+    {{ content }}
+  </main>
+  {% else %}
+  <main id="main-content" class="site-shell inner-page" tabindex="-1">
+    <article class="prose">
+      <h1>{{ page.title }}</h1>
+      {{ content }}
+    </article>
+  </main>
+  {% endif %}
+  <footer class="site-footer">
+    <div class="site-shell footer-inner">
+      <span>© {{ site.time | date: "%Y" }} {{ site.name }}</span>
+      <a href="https://github.com/{{ site.author.github }}">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+  {% if content contains 'language-mermaid' %}
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: false, theme: 'default' });
+    await mermaid.run({ querySelector: 'pre > code.language-mermaid' });
+  </script>
+  {% endif %}
+</body>
+</html>

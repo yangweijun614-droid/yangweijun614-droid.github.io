@@ -1,27 +1,61 @@
 ---
 title: "关于我"
 permalink: /
+portfolio_home: true
 ---
 
-你好，我是杨伟俊，算法工程师，求职意向：算法工程师（Agent · RAG · 应用评测），意向城市北京。
+<section class="hero" aria-labelledby="intro-title">
+  <div class="hero-copy">
+    <p class="hero-role">AI 应用开发工程师</p>
+    <h1 id="intro-title">杨伟俊<span aria-hidden="true">.</span></h1>
+    <p class="hero-description">我关注能查到证据、能调用工具、也能用测试说明效果的 AI 应用。近期主要在做中文知识库问答、Agent 工作流和应用评测。</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="{{ '/projects/' | relative_url }}">浏览项目 <span aria-hidden="true">↗</span></a>
+      <a class="button button-light" href="{{ '/cv/' | relative_url }}">查看简历</a>
+    </div>
+  </div>
+  <div class="hero-feature">
+    <p class="feature-label">SearchAtlas RAG Audit</p>
+    <h2>中文问答证据链审计</h2>
+    <p>用检索轨迹定位漏召回、漏引用，以及引用与原文不符的问题。</p>
+    <div class="feature-stat">
+      <span><strong>98.82%</strong><small>扩展后 Recall@5</small></span>
+      <span><strong>100</strong><small>合成标注题</small></span>
+    </div>
+    <a href="{{ '/projects/#searchatlas' | relative_url }}">查看评测结果 <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
 
-GitHub：[github.com/yangweijun614-droid](https://github.com/yangweijun614-droid) · 邮箱：yangweijun614@gmail.com
+<section class="home-section" aria-labelledby="projects-heading">
+  <div class="section-heading">
+    <h2 id="projects-heading">精选项目</h2>
+    <a href="{{ '/projects/' | relative_url }}">全部项目 <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="project-grid">
+    <article class="project-card">
+      <p class="card-topic">RAG 评测 · 个人项目</p>
+      <h3><a href="{{ '/projects/#searchatlas' | relative_url }}">SearchAtlas RAG Audit</a></h3>
+      <p>把查询改写、检索结果与最终引用串成证据图，用固定题集比较检索策略。</p>
+    </article>
+    <article class="project-card">
+      <p class="card-topic">Agent · 开源演示</p>
+      <h3><a href="{{ '/architecture/' | relative_url }}">企业知识库与审批查询 Agent</a></h3>
+      <p>用虚构制度和模拟单据演示带条款出处的问答、按角色过滤检索和本人审批查询。</p>
+    </article>
+    <article class="project-card">
+      <p class="card-topic">代码生成 · 方案设计</p>
+      <h3><a href="{{ '/projects/#code-agent' | relative_url }}">Code Agent 与回归评测</a></h3>
+      <p>设计候选补丁、隔离测试和人工复核流程，比较单轮生成与测试反馈修订。</p>
+    </article>
+  </div>
+</section>
 
-**专业技能**
-
-- 后端开发：用 FastAPI 封装 Python 接口，做请求参数校验和流式响应，通过 Docker 交付运行环境。
-- RAG 检索：用 Milvus 做 BM25 与向量召回，按权限过滤和重排，生成端附出处并处理证据不足的请求。
-- Agent 编排：用 LangGraph 管理分支和会话状态。Function Calling 生成工具参数，MCP 对接业务工具。
-- 应用评测：用固定评测集分别检查检索召回、引用正确性和工具执行结果，通过日志定位失败环节。
-- 推理压测：固定负载和并发，统计首 Token 延迟、端到端 P95 和成功 QPS（每秒成功请求数）。
-
-**个人优势**
-
-- 工程落地能力：熟悉 FastAPI、Docker、Milvus、LangGraph 等工具链，能独立完成从接口封装到检索、Agent 编排的端到端实现。
-- 评测意识强：习惯用固定评测集和量化指标（Recall@5、引用正确率、工具调用成功率、P95 延迟等）验证效果，善于通过日志定位失败环节。
-- Agent 与 RAG 方向聚焦：在混合召回、重排、权限过滤、Function Calling、MCP 工具对接等方面有项目实践，关注证据不足时的拒答与引用可追溯性。
-- 学习与协作：具备快速学习新模型与框架的能力，注重文档化与可复现实验，便于团队协作与迭代。
-
-**更多**
-
-- 项目：[AI 项目](/projects/) · 简历：[简历](/cv/) · 学习笔记：[学习笔记](/notes/)
+<section class="home-section" aria-labelledby="skills-heading">
+  <div class="section-heading"><h2 id="skills-heading">技术方向</h2></div>
+  <dl class="skill-grid">
+    <div><dt>应用开发</dt><dd>Python · FastAPI · Docker</dd></div>
+    <div><dt>检索与证据</dt><dd>BM25 · Milvus · 重排 · 引用校验</dd></div>
+    <div><dt>Agent 与工具</dt><dd>LangGraph · Function Calling · MCP</dd></div>
+    <div><dt>评测与工程</dt><dd>pytest · Git · 推理压测 · 日志定位</dd></div>
+  </dl>
+</section>

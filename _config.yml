@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale: "zh-CN"
 site_theme: "air"
-title: "个人主页"
+title: "杨伟俊 · AI 应用开发"
 title_separator          : "-"
 name: "杨伟俊"
-description: "个人介绍、AI 项目、学习笔记与简历。"
+description: "杨伟俊的个人作品集，聚焦 Agent、RAG 与应用评测。"
 url: "https://yangweijun614-droid.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository: "yangweijun614-droid/yangweijun614-droid.github.io"
@@ -22,7 +22,6 @@ repository: "yangweijun614-droid/yangweijun614-droid.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   name: "杨伟俊"
-  email: "yangweijun614@gmail.com"
   github: "yangweijun614-droid"
 
 # Publication Category - The following the list of publication categories and their headings
@@ -197,7 +196,7 @@ defaults:
       path: ""
       type: pages
     values:
-      layout: single
+      layout: portfolio
       author_profile: true
   # _teaching
   - scope:
