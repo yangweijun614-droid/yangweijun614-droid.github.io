@@ -4,27 +4,29 @@ permalink: /
 portfolio_landing: true
 ---
 
-<section class="identity" aria-labelledby="intro-title">
-  <div class="identity-main">
-    <p class="eyebrow">AI 应用开发工程师</p>
-    <h1 id="intro-title">杨伟俊</h1>
-    <p class="identity-summary">我做能给出可信证据的 AI 应用。</p>
-    <p class="identity-detail">近期关注中文知识库问答、Agent 工具工作流和应用评测。从检索和权限过滤，到引用核查和回归测试，我希望每一步都有迹可循。</p>
-    <div class="actions">
-      <a class="button button-primary" href="{{ '/cv/' | relative_url }}">查看简历 <span aria-hidden="true">↗</span></a>
-      <a class="button" href="{{ '/projects/' | relative_url }}">浏览项目</a>
-      <a class="button" href="https://github.com/{{ site.author.github }}">GitHub <span aria-hidden="true">↗</span></a>
-    </div>
+<section class="identity" aria-labelledby="profile-title">
+  <p class="eyebrow">Engineering Portfolio</p>
+  <h1 id="profile-title">{{ site.name }}</h1>
+  <p class="identity-summary">AI 应用开发工程师，专注于 Agent、知识检索与应用评测。</p>
+  <p class="profile-location" lang="en"><span>Beijing</span> · China</p>
+  <div class="actions">
+    <a class="button button-primary" href="{{ '/cv/' | relative_url }}">查看简历</a>
+    <a class="button" href="{{ '/projects/' | relative_url }}">浏览项目</a>
   </div>
-  <aside class="evidence" aria-labelledby="audit-title">
-    <h2 id="audit-title"><a href="{{ '/projects/#searchatlas' | relative_url }}">SearchAtlas RAG Audit <span aria-hidden="true">↗</span></a></h2>
-    <dl class="score-list">
-      <div><dt>前 5 条结果的证据召回率</dt><dd>98.82%</dd></div>
-      <div><dt>离线评测标注题</dt><dd>100<span> 道</span></dd></div>
-      <div><dt>无答案题正确拒答</dt><dd>0 / 15</dd></div>
-    </dl>
-    <p>合成题集 · BM25 同义词扩展。召回率按 85 道可回答题统计。</p>
-  </aside>
+  <nav class="profile-links" aria-label="个人链接">
+    <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+    <a href="{{ '/architecture/' | relative_url }}">项目架构</a>
+    <a href="{{ '/notes/' | relative_url }}">学习笔记</a>
+  </nav>
+</section>
+
+<section class="profile-card" aria-labelledby="profile-story">
+  <h2 id="profile-story">让知识库的回答有据可查</h2>
+  <p>我做中文知识库问答和 Agent 工具工作流。遇到一个答错的问题，我会沿着查询改写、检索结果和最终引用往回查，找到证据在哪一步丢失。SearchAtlas RAG Audit 记录的就是这条路径。</p>
+  <div class="audit-note">
+    <a href="{{ '/projects/#searchatlas' | relative_url }}">SearchAtlas 离线评测 <span aria-hidden="true">↗</span></a>
+    <p>在 100 道合成标注题中，使用同义词扩展的 BM25 在 85 道可回答题上的 Recall@5 为 98.82%；15 道无答案题中，系统正确拒答了 0 道。</p>
+  </div>
 </section>
 
 <section class="editorial-section" aria-labelledby="work-title">

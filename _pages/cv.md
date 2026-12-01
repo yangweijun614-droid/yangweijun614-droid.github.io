@@ -4,22 +4,25 @@ permalink: /cv/
 portfolio_landing: true
 ---
 
-<section class="identity cv-identity" aria-labelledby="cv-title">
-  <div class="identity-main">
-    <p class="eyebrow">AI 应用开发工程师 · 北京</p>
-    <h1 id="cv-title">杨伟俊</h1>
-    <p class="identity-summary">Agent、RAG 与应用评测</p>
-    <p class="identity-detail">有 Python 后端、检索、工具编排和应用评测的项目实践。关注回答能否追溯到原文、权限是否落实，以及改动能否通过固定题集验证。</p>
-    <div class="actions">
-      <a class="button button-primary" href="#experience">查看项目经历 <span aria-hidden="true">↓</span></a>
-      <a class="button" href="https://github.com/{{ site.author.github }}">GitHub <span aria-hidden="true">↗</span></a>
-    </div>
+<section class="identity" aria-labelledby="profile-title">
+  <p class="eyebrow">Engineering CV</p>
+  <h1 id="profile-title">{{ site.name }}</h1>
+  <p class="identity-summary">AI 应用开发工程师，专注于 Agent、知识检索与应用评测。</p>
+  <p class="profile-location" lang="en"><span>Beijing</span> · China</p>
+  <div class="actions">
+    <a class="button button-primary" href="#experience">查看项目经历</a>
+    <a class="button" href="{{ '/projects/' | relative_url }}">浏览项目</a>
   </div>
-  <nav class="cv-index" aria-label="简历目录">
-    <a href="#experience">项目经历 <span aria-hidden="true">↓</span></a>
-    <a href="#capabilities">专业技能 <span aria-hidden="true">↓</span></a>
-    <a href="#education">教育与学习 <span aria-hidden="true">↓</span></a>
+  <nav class="profile-links" aria-label="个人链接与简历目录">
+    <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+    <a href="#capabilities">专业技能</a>
+    <a href="#education">教育与学习</a>
   </nav>
+</section>
+
+<section class="profile-card" aria-labelledby="profile-story">
+  <h2 id="profile-story">从 Python 后端到 AI 应用开发</h2>
+  <p>我用 Python 和 FastAPI 开发后端接口，用 LangGraph 编排工具调用。在企业知识库项目里，我把权限过滤放进检索流程，让回答指向具体条款。在 SearchAtlas 项目里，我用固定题集追踪每次改动对召回、引用和拒答的影响。</p>
 </section>
 
 <section class="editorial-section" id="experience" aria-labelledby="experience-title">
