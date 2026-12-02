@@ -14,6 +14,8 @@ permalink: /projects/
 - **办事引导**　工作流按事项分流到医保、公积金、社保等知识检索分支。材料不足时可以继续追问；投诉引导则分别查询部门、法规和办理渠道。
 - **前后端联动**　JavaScript 负责连接表单和对话窗口，Python 后端处理登录并转发 Dify 的响应。工作流开始输出后，浏览器可以逐段显示答复。
 
+[查看《政务门户》项目介绍（PDF，1 页）]({{ '/assets/pdfs/gov-portal.pdf' | relative_url }})
+
 <h2 id="ecommerce-intent-classification">中文电商客服意图识别系统</h2>
 
 **第 6 组团队实战 · 我担任项目负责人**

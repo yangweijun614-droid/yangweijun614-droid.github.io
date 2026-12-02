@@ -2,16 +2,17 @@
 title: "关于我"
 permalink: /
 portfolio_landing: true
+description: "Ethan Yang 的 AI 应用开发作品集，收录政务助手、中文意图识别、检索评测项目与智能体学习笔记。"
 ---
 
 <section class="identity" aria-labelledby="profile-title">
   <p class="eyebrow">Engineering Portfolio</p>
   <h1 id="profile-title">{{ site.name }}</h1>
-  <p class="identity-summary">AI 应用开发工程师，专注于 Agent、知识检索与应用评测。</p>
+  <p class="identity-summary">AI 应用开发工程师，关注中文问答、意图识别与智能体评测。</p>
   <p class="profile-location" lang="en"><span>Beijing</span> · China</p>
   <div class="actions">
-    <a class="button button-primary" href="{{ '/cv/' | relative_url }}">查看简历</a>
-    <a class="button" href="{{ '/projects/' | relative_url }}">浏览项目</a>
+    <a class="button button-primary" href="#work-title">看精选项目</a>
+    <a class="button" href="{{ '/cv/' | relative_url }}">查看简历</a>
   </div>
   <nav class="profile-links" aria-label="个人链接">
     <a href="https://github.com/{{ site.author.github }}">GitHub</a>
@@ -21,12 +22,9 @@ portfolio_landing: true
 </section>
 
 <section class="profile-card" aria-labelledby="profile-story">
-  <h2 id="profile-story">让知识库的回答有据可查</h2>
-  <p>我做中文知识库问答和 Agent 工具工作流。遇到一个答错的问题，我会沿着查询改写、检索结果和最终引用往回查，找到证据在哪一步丢失。SearchAtlas RAG Audit 记录的就是这条路径。</p>
-  <div class="audit-note">
-    <a href="{{ '/projects/#searchatlas' | relative_url }}">SearchAtlas 离线评测 <span aria-hidden="true">↗</span></a>
-    <p>在 100 道合成标注题中，使用同义词扩展的 BM25 在 85 道可回答题上的 Recall@5 为 98.82%；15 道无答案题中，系统正确拒答了 0 道。</p>
-  </div>
+  <h2 id="profile-story">从用户的一句话，到系统的下一步</h2>
+  <p>“我想退款”和“退款到哪了”只差几个字，客服系统却要走两条流程。我在中文电商客服项目里带队做意图识别，也做了一个政务门户，让用户填过的办事资料能接着用在下一轮问答里。</p>
+  <p>我也关心系统答错时能否找到原因。在 SearchAtlas 里，我把检索到的条款和回答里的引用逐条对照，区分是没找到依据，还是找到了却用错了。</p>
 </section>
 
 <section class="editorial-section" aria-labelledby="work-title">
@@ -36,20 +34,20 @@ portfolio_landing: true
   </div>
   <div class="work-list">
     <article class="work-row">
-      <p class="work-type">智能体应用</p>
-      <div><h3><a href="{{ '/projects/#gov-portal' | relative_url }}">政务门户</a></h3><p>把办事表单和政务问答接到同一段对话里，支持政策查询、材料追问和办事网点查询。</p></div>
+      <p class="work-type">政务问答</p>
+      <div><h3><a href="{{ '/projects/#gov-portal' | relative_url }}">政务门户</a></h3><p>把表单和 Dify 助手接在一起。用户填好办事资料后可以直接追问，助手根据事项检索政策或补问材料。</p></div>
     </article>
     <article class="work-row">
-      <p class="work-type">离线评测</p>
-      <div><h3><a href="{{ '/projects/#searchatlas' | relative_url }}">SearchAtlas RAG Audit</a></h3><p>把查询改写、召回结果和最终引用串成证据图，逐题定位漏召回、漏引用和引文错误。</p></div>
+      <p class="work-type">团队实战</p>
+      <div><h3><a href="{{ '/projects/#ecommerce-intent-classification' | relative_url }}">中文电商客服意图识别系统</a></h3><p>担任项目负责人。团队用 fastText、BERT 和大模型逐级处理五类客服意图，在 324 条测试样本上，三级方案的准确率为 89.81%。</p></div>
     </article>
     <article class="work-row">
-      <p class="work-type">开源演示</p>
-      <div><h3><a href="{{ '/architecture/' | relative_url }}">企业知识库与审批查询 Agent</a></h3><p>用模拟数据演示带版本的制度问答、按角色过滤，以及本人审批查询。</p></div>
+      <p class="work-type">多标签分类</p>
+      <div><h3><a href="{{ '/projects/#stack-overflow-tagger' | relative_url }}">Stack Overflow 标签推荐系统</a></h3><p>负责 Qwen 分类和离线评估。模型从 20 个候选标签中为技术提问选出多个标签，评估脚本分别记录漏标、格式错误和请求失败。</p></div>
     </article>
     <article class="work-row">
-      <p class="work-type">方案设计</p>
-      <div><h3><a href="{{ '/projects/#code-agent' | relative_url }}">Code Agent 与回归评测</a></h3><p>设计候选补丁、隔离测试与人工复核流程，对比单轮生成和测试反馈修订。</p></div>
+      <p class="work-type">检索评测</p>
+      <div><h3><a href="{{ '/projects/#searchatlas' | relative_url }}">SearchAtlas RAG Audit</a></h3><p>在合成题集上，同义词扩展使 85 道可回答题的前五条召回率达到 98.82%，但 15 道无答案题全部未能正确拒答。</p></div>
     </article>
   </div>
 </section>
@@ -62,4 +60,12 @@ portfolio_landing: true
     <div><dt>Agent 与工具</dt><dd>LangGraph · Function Calling · MCP</dd></div>
     <div><dt>评测与工程</dt><dd>pytest · Git · 推理压测 · 日志定位</dd></div>
   </dl>
+</section>
+
+<section class="editorial-section" aria-labelledby="reading-title">
+  <div class="section-heading"><h2 id="reading-title">学习笔记</h2></div>
+  <article class="work-row">
+    <p class="work-type">智能体开发</p>
+    <div><h3><a href="{{ '/notes/#hello-agents' | relative_url }}">《Hello-Agents》阅读索引</a></h3><p>按四个问题找章节：何时调用工具、怎样编排 Dify 工作流、下一轮对话该保留什么，以及如何评估一次改动。</p></div>
+  </article>
 </section>
