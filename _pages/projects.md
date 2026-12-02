@@ -5,6 +5,18 @@ permalink: /projects/
 
 <p class="page-intro">围绕证据、权限和评测，展示个人项目、可运行的演示和方案设计。</p>
 
+<h2 id="stack-overflow-tagger">Stack Overflow 标签推荐系统</h2>
+
+**第 5 组团队实战 · 个人负责 Qwen 分类与评估**
+
+- **起因与痛点**　技术提问往往同时涉及语言、框架和库。系统读取标题和正文，在 20 个候选标签内推荐零个或多个标签，辅助提问者标记帖子。
+- **项目架构**　答辩展示了三种编码器并行生成候选的链路。JEV 根据候选和置信度选择或合并，存在漏标风险时可调用 DeepSeek 补标。
+- **难点与解法**　在同一批 2,000 道验证抽样题上，BERT-base 召回率为 95.36%，精确率为 59.83%。推理链路给不同模型设置各自阈值，候选全空时返回低置信结果。
+- **技术实现**　我负责百炼 Qwen 的零样本分类与离线评估，用固定标签白名单校验 JSON。参考标签留在本地评分，合法空输出、格式错误和请求失败分别统计。
+- **优化与验证**　为批量评估加入 SQLite 断点续跑和逐题日志，重跑只处理缺失题。真实 API 联调中，5 道题均返回合法 JSON，其中 1 道漏标。
+
+[查看项目案例（PDF）]({{ '/assets/pdfs/yang-weijun-stack-overflow-tagger.pdf' | relative_url }})
+
 <h2 id="searchatlas">SearchAtlas RAG Audit</h2>
 
 **个人项目 · 基于开源 SearchAtlas 二次开发**
