@@ -34,6 +34,10 @@ description: "Ethan Yang 的 AI 应用开发作品集，收录政务助手、中
   </div>
   <div class="work-list">
     <article class="work-row">
+      <p class="work-type">自主开发 · iOS</p>
+      <div><h3><a href="{{ '/independent-projects/#coach' | relative_url }}">砺速 Coach · 本机教练工具</a></h3><p>把会员档案、训练视频分析、体态体测和课后复盘放进一个 iPhone 应用，帮助教练从一次训练持续跟进到下一次。</p></div>
+    </article>
+    <article class="work-row">
       <p class="work-type">教育问答</p>
       <div><h3><a href="{{ '/projects/#edurag' | relative_url }}">EduRAG 教育知识库问答系统</a></h3><p>常见咨询优先匹配标准答案。遇到需要课程资料的专业问题，系统检索相关片段，找回完整段落，再生成回答。</p></div>
     </article>

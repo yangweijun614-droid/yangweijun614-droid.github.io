@@ -3,6 +3,8 @@ main:
     url: "/"
   - title: "AI 项目"
     url: "/projects/"
+  - title: "自己开发项目和专利"
+    url: "/independent-projects/"
   - title: "学习笔记"
     url: "/notes/"
   - title: "简历"
