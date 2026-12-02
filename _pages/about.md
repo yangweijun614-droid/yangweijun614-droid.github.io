@@ -34,6 +34,10 @@ description: "Ethan Yang 的 AI 应用开发作品集，收录政务助手、中
   </div>
   <div class="work-list">
     <article class="work-row">
+      <p class="work-type">教育问答</p>
+      <div><h3><a href="{{ '/projects/#edurag' | relative_url }}">EduRAG 教育知识库问答系统</a></h3><p>常见咨询优先匹配标准答案。遇到需要课程资料的专业问题，系统检索相关片段，找回完整段落，再生成回答。</p></div>
+    </article>
+    <article class="work-row">
       <p class="work-type">政务问答</p>
       <div><h3><a href="{{ '/projects/#gov-portal' | relative_url }}">政务门户</a></h3><p>把表单和 Dify 助手接在一起。用户填好办事资料后可以直接追问，助手根据事项检索政策或补问材料。</p></div>
     </article>
@@ -43,7 +47,7 @@ description: "Ethan Yang 的 AI 应用开发作品集，收录政务助手、中
     </article>
     <article class="work-row">
       <p class="work-type">多标签分类</p>
-      <div><h3><a href="{{ '/projects/#stack-overflow-tagger' | relative_url }}">Stack Overflow 标签推荐系统</a></h3><p>负责 Qwen 分类和离线评估。模型从 20 个候选标签中为技术提问选出多个标签，评估脚本分别记录漏标、格式错误和请求失败。</p></div>
+      <div><h3><a href="{{ '/projects/#stack-overflow-tagger' | relative_url }}">Stack Overflow 标签推荐系统</a></h3><p>我独立完成了数据处理、模型对比、标签推荐和离线评估。系统从 20 个候选标签中为每道技术提问选出适用的标签。</p></div>
     </article>
     <article class="work-row">
       <p class="work-type">检索评测</p>
