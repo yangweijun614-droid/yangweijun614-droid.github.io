@@ -36,6 +36,10 @@ portfolio_landing: true
   </div>
   <div class="work-list">
     <article class="work-row">
+      <p class="work-type">智能体应用</p>
+      <div><h3><a href="{{ '/projects/#gov-portal' | relative_url }}">政务门户</a></h3><p>把办事表单和政务问答接到同一段对话里，支持政策查询、材料追问和办事网点查询。</p></div>
+    </article>
+    <article class="work-row">
       <p class="work-type">离线评测</p>
       <div><h3><a href="{{ '/projects/#searchatlas' | relative_url }}">SearchAtlas RAG Audit</a></h3><p>把查询改写、召回结果和最终引用串成证据图，逐题定位漏召回、漏引用和引文错误。</p></div>
     </article>
