@@ -6,6 +6,7 @@ description: "Ethan Yang 的 AI 应用开发作品集，收录政务助手、中
 ---
 
 <section class="identity" aria-labelledby="profile-title">
+  <div class="identity-copy">
   <p class="eyebrow">Engineering Portfolio</p>
   <h1 id="profile-title">{{ site.name }}</h1>
   <p class="identity-summary">AI 应用开发工程师，关注中文问答、意图识别与智能体评测。</p>
@@ -19,6 +20,8 @@ description: "Ethan Yang 的 AI 应用开发作品集，收录政务助手、中
     <a href="{{ '/architecture/' | relative_url }}">项目架构</a>
     <a href="{{ '/notes/' | relative_url }}">学习笔记</a>
   </nav>
+  </div>
+  <img class="profile-portrait" src="{{ '/images/ethan-yang-portrait.jpg' | relative_url }}" alt="Ethan Yang 的个人照片" width="800" height="800" fetchpriority="high" decoding="async">
 </section>
 
 <section class="profile-card" aria-labelledby="profile-story">

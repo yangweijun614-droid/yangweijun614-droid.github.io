@@ -101,3 +101,12 @@ img { max-width: 100%; height: auto; }
   .work-row, .education-list li, .skill-grid { grid-template-columns: 1fr; gap: 4px; }
   .skill-grid { gap: 0; }
 }
+
+/* Portrait in the homepage introduction. */
+.identity { max-width: none; display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 300px); align-items: center; gap: clamp(28px, 5vw, 72px); }
+.identity-copy { min-width: 0; max-width: 58rem; }
+.profile-portrait { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 20px; border: 1px solid var(--line); }
+@media (max-width: 750px) {
+  .identity { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .profile-portrait { grid-row: 1; width: clamp(160px, 45vw, 220px); }
+}
