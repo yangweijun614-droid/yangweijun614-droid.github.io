@@ -16,6 +16,7 @@ description: "Ethan Yang 的 AI 应用开发作品集，收录政务助手、中
       <a class="button" href="{{ '/cv/' | relative_url }}">查看简历</a>
     </div>
     <nav class="profile-links" aria-label="个人链接">
+      <a href="mailto:yangweijun614@gmail.com">yangweijun614@gmail.com</a>
       <a href="https://github.com/{{ site.author.github }}">GitHub</a>
       <a href="{{ '/architecture/' | relative_url }}">项目架构</a>
       <a href="{{ '/notes/' | relative_url }}">学习笔记</a>
