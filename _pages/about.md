@@ -5,21 +5,21 @@ portfolio_landing: true
 description: "Ethan Yang 的 AI 应用开发作品集，收录政务助手、中文意图识别、检索评测项目与智能体学习笔记。"
 ---
 
-<section class="identity" aria-labelledby="profile-title">
+<section class="identity identity-with-portrait" aria-labelledby="profile-title">
   <div class="identity-copy">
-  <p class="eyebrow">Engineering Portfolio</p>
-  <h1 id="profile-title">{{ site.name }}</h1>
-  <p class="identity-summary">AI 应用开发工程师，关注中文问答、意图识别与智能体评测。</p>
-  <p class="profile-location" lang="en"><span>Beijing</span> · China</p>
-  <div class="actions">
-    <a class="button button-primary" href="#work-title">看精选项目</a>
-    <a class="button" href="{{ '/cv/' | relative_url }}">查看简历</a>
-  </div>
-  <nav class="profile-links" aria-label="个人链接">
-    <a href="https://github.com/{{ site.author.github }}">GitHub</a>
-    <a href="{{ '/architecture/' | relative_url }}">项目架构</a>
-    <a href="{{ '/notes/' | relative_url }}">学习笔记</a>
-  </nav>
+    <p class="eyebrow">Engineering Portfolio</p>
+    <h1 id="profile-title">{{ site.name }}</h1>
+    <p class="identity-summary">AI 应用开发工程师，关注中文问答、意图识别与智能体评测。</p>
+    <p class="profile-location" lang="en"><span>Beijing</span> · China</p>
+    <div class="actions">
+      <a class="button button-primary" href="#work-title">看精选项目</a>
+      <a class="button" href="{{ '/cv/' | relative_url }}">查看简历</a>
+    </div>
+    <nav class="profile-links" aria-label="个人链接">
+      <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+      <a href="{{ '/architecture/' | relative_url }}">项目架构</a>
+      <a href="{{ '/notes/' | relative_url }}">学习笔记</a>
+    </nav>
   </div>
   <img class="profile-portrait" src="{{ '/images/ethan-yang-portrait.jpg' | relative_url }}" alt="Ethan Yang 的个人照片" width="800" height="800" fetchpriority="high" decoding="async">
 </section>

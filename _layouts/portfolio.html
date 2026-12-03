@@ -4,6 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% include seo.html %}
+  <meta name="theme-color" content="#121212">
+  <script src="{{ '/assets/js/portfolio-theme.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   <link rel="icon" href="{{ '/images/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
@@ -15,11 +17,17 @@
         <span class="brand-mark" aria-hidden="true">EY</span>
         <span>{{ site.name }}</span>
       </a>
-      <nav class="site-nav" aria-label="网站导航">
-        {% for item in site.data.navigation.main %}
-        <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
-        {% endfor %}
-      </nav>
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="网站导航">
+          {% for item in site.data.navigation.main %}
+          <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+          {% endfor %}
+        </nav>
+        <button type="button" class="theme-toggle" aria-label="浅色主题" aria-pressed="false" hidden>
+          <span class="theme-sun" aria-hidden="true">☼</span>
+          <span class="theme-moon" aria-hidden="true">☾</span>
+        </button>
+      </div>
     </div>
   </header>
   {% if page.portfolio_landing %}
@@ -36,7 +44,10 @@
   {% endif %}
   <footer class="site-footer">
     <div class="site-shell footer-inner">
-      <span>© {{ site.time | date: "%Y" }} {{ site.name }}</span>
+      <div>
+        <span>© {{ site.time | date: "%Y" }} {{ site.name }}</span>
+        <small class="design-credit">设计参考 <a href="https://vibefather.ai/t/minimal-developer-portfolio">VibeFather</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></small>
+      </div>
       <a href="https://github.com/{{ site.author.github }}">GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </footer>
