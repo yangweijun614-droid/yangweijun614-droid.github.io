@@ -15,7 +15,7 @@ permalink: /projects/
 - **检索课程资料**　专业咨询进入 Milvus，同时按语义和关键词查找相关片段。检索命中短片段后，系统找回所属段落并去重，候选较多时再重排，让语言模型能读到术语前后的解释。
 - **检查回答质量**　项目包含 RAGAS 评估脚本，分别考察回答是否有资料支持、是否切题，以及检索上下文的精确率和召回率。
 
-[查看《EduRAG》项目介绍（PDF，1 页）]({{ '/assets/pdfs/edurag.pdf' | relative_url }})
+[查看《EduRAG》项目案例（PDF，5 页）]({{ '/assets/pdfs/edurag.pdf' | relative_url }})
 
 <h2 id="gov-portal">政务门户</h2>
 
