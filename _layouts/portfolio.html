@@ -18,15 +18,28 @@
         <span>{{ site.name }}</span>
       </a>
       <div class="header-controls">
-        <nav class="site-nav" aria-label="网站导航">
+        <nav id="site-nav" class="site-nav" aria-label="网站导航">
           {% for item in site.data.navigation.main %}
-          <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+          {% assign is_current = false %}
+          {% if page.url == item.url %}
+            {% assign is_current = true %}
+          {% elsif item.url == '/projects/' %}
+            {% if page.url == '/independent-projects/' or page.url == '/architecture/' %}
+              {% assign is_current = true %}
+            {% endif %}
+          {% endif %}
+          <a href="{{ item.url | relative_url }}"{% if is_current %} aria-current="page"{% endif %}>{{ item.title }}</a>
           {% endfor %}
         </nav>
-        <button type="button" class="theme-toggle" aria-label="浅色主题" aria-pressed="false" hidden>
-          <span class="theme-sun" aria-hidden="true">☼</span>
-          <span class="theme-moon" aria-hidden="true">☾</span>
-        </button>
+        <div class="header-actions">
+          <button type="button" class="theme-toggle" aria-label="切换浅色或深色主题" aria-pressed="false" hidden>
+            <span class="theme-sun" aria-hidden="true">☼</span>
+            <span class="theme-moon" aria-hidden="true">☾</span>
+          </button>
+          <button type="button" class="nav-toggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="site-nav">
+            <span class="nav-toggle-bars" aria-hidden="true"></span>
+          </button>
+        </div>
       </div>
     </div>
   </header>

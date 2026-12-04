@@ -1,22 +1,23 @@
 ---
-title: "简历"
+title: "关于"
 permalink: /cv/
 portfolio_landing: true
 ---
 
 <section class="identity" aria-labelledby="profile-title">
-  <p class="eyebrow">Engineering CV</p>
+  <p class="eyebrow">About &amp; CV</p>
   <h1 id="profile-title">{{ site.name }}</h1>
-  <p class="identity-summary">AI 应用开发工程师，专注于 Agent、知识检索与应用评测。</p>
+  <p class="identity-summary">AI 应用开发工程师 &amp; 独立产品开发者，专注于 Agent、知识检索评测与原生 iOS 工具开发。</p>
   <p class="profile-location" lang="en"><span>Beijing</span> · China</p>
   <div class="actions">
     <a class="button button-primary" href="#experience">查看项目经历</a>
-    <a class="button" href="{{ '/projects/' | relative_url }}">浏览项目</a>
+    <a class="button" href="mailto:yangweijun614@gmail.com">联系我</a>
   </div>
   <nav class="profile-links" aria-label="个人链接与简历目录">
-    <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+    <a href="https://github.com/{{ site.author.github }}">GitHub ↗</a>
     <a href="#capabilities">专业技能</a>
     <a href="#education">教育与学习</a>
+    <a href="{{ '/independent-projects/' | relative_url }}">自研产品与专利</a>
   </nav>
 </section>
 
