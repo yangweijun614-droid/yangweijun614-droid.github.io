@@ -1,9 +1,11 @@
 ---
-title: "AI 项目"
+title: "作品"
 permalink: /projects/
 ---
 
-<p class="page-intro">围绕证据、权限和评测，展示个人项目、可运行的演示和方案设计。</p>
+<p class="page-intro">围绕自研产品、检索评测与 AI 应用工程，收录完整项目案例、可运行演示与方案设计。</p>
+
+<p class="subpage-links">专题入口：<a href="{{ '/independent-projects/' | relative_url }}">自研产品与专利（砺速 Coach）</a> · <a href="{{ '/architecture/' | relative_url }}">架构与权限设计</a></p>
 
 <h2 id="edurag">EduRAG 教育知识库问答系统</h2>
 
