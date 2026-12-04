@@ -18,6 +18,23 @@ Datawhale 的开源中文教程。这份阅读索引对应 **V1.0.3**，页码�
 
 [在线阅读](https://datawhalechina.github.io/hello-agents/) · [下载中文版 PDF（V1.0.3）](https://github.com/datawhalechina/hello-agents/releases/download/V1.0.3/Hello-Agents-V1.0.3-20260717.pdf)
 
+<h2 id="understanding-ai-agent">深入理解 AI Agent：设计原理与工程实践</h2>
+
+李博杰开源发布的中文技术书（**3.0 版**），围绕核心公式 **Agent = LLM + 上下文 + 工具**，系统拆解从上下文工程、RAG 记忆、MCP/Skills 到评估、后训练与多 Agent 协作的完整工程实践。
+
+| 章节主题 | 核心内容速览 |
+| --- | --- |
+| 第 1 章 · AI Agent 入门 | 现代 Agent 组成、ReAct 循环、Harness 工程与编排模式选择。 |
+| 第 2 章 · 上下文工程 | KV Cache / Prompt Cache 友好设计、系统提示词、Agent Skills、状态栏与分层上下文压缩。 |
+| 第 3 章 · 用户记忆和知识库 | 记忆评估与存储格式、RAG 混合检索与重排、文件系统范式与智能体化 RAG。 |
+| 第 4 章 · 工具 | 工具设计原则、MCP 与 Skill Hub 生态、海量工具的层次化组织与按需发现。 |
+| 第 5–6 章 · Coding Agent 与交互扩展 | 代码作为通用 Agent 元能力、异步事件驱动、语音与 Computer Use（GUI 自动化）。 |
+| 第 7 章 · Agent 的评估 | 以 τ²-bench 为例讲解成功标准、评估环境、数据集设计与自动化评估方法。 |
+| 第 8–9 章 · 模型后训练与持续进化 | 预训练到 RL 四阶段全景、SFT 与强化学习、从运行轨迹构建持续进化闭环。 |
+| 第 10 章 · 多 Agent 协作 | 上下文经济学、共享与独立上下文分工、Loop 工程（提议者—审核者）与 A2A 协议。 |
+
+[开源仓库](https://github.com/bojieli/ai-agent-book) · [下载中文版 EPUB（最新版）](https://github.com/bojieli/ai-agent-book/releases/download/latest/AI-Agents-in-Depth-mn.epub) · [下载中文版 PDF（最新版）](https://github.com/bojieli/ai-agent-book/releases/download/latest/AI-Agents-in-Depth-mn.pdf)
+
 <h2 id="retrospectives">工程与产品复盘</h2>
 
 - **RAG 检索评测复盘：高召回率下为何仍难以正确拒答** <span class="status-pill">撰写中 · Draft</span>  

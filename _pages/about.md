@@ -124,6 +124,13 @@ description: "Ethan Yang 的个人作品集与技术博客，聚焦 AI 应用工
   </div>
   <div class="work-list article-list">
     <article class="work-row">
+      <p class="work-type">阅读索引 · 开源电子书</p>
+      <div>
+        <h3><a href="{{ '/notes/#understanding-ai-agent' | relative_url }}">《深入理解 AI Agent：设计原理与工程实践》阅读索引与 EPUB</a></h3>
+        <p>李博杰 3.0 版开源教程，覆盖上下文工程、KV Cache、RAG 记忆、MCP/Skills、评估基准、后训练与多 Agent 协作，附 EPUB 下载。</p>
+      </div>
+    </article>
+    <article class="work-row">
       <p class="work-type">阅读索引 · 智能体开发</p>
       <div>
         <h3><a href="{{ '/notes/#hello-agents' | relative_url }}">《Hello-Agents》阅读索引</a></h3>
