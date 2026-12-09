@@ -116,8 +116,6 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
     <div class="rm-callout">
       无监督只有「开荒」才用得上：全国乃至全球没有一家公司做过、没有任何先验和参考，从零开一个领域。而且就算开了荒，聚类最后也会转成分类问题。
     </div>
-    <div class="rm-callout rm-callout-accent">结论：会回归、会分类就够，日常主力是分类。</div>
-    <div class="rm-callout">讲师的减法贯穿全课：用不到的先放下（无监督、boosting、逻辑回归）；简历要写的、后面要用的，才是重点。</div>
   </section>
 
   <!-- ML-03 -->
