@@ -38,10 +38,6 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
         <span class="rm-badge">2022底—</span>
       </li>
     </ol>
-    <blockquote class="rm-quote">
-      <p>「大家来的目的是高薪就业，我来的目的就是帮你高薪就业。」</p>
-      <footer>—— 讲师开场立的规矩</footer>
-    </blockquote>
   </section>
 
   <!-- PART 1 -->
@@ -356,9 +352,6 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
       <div class="rm-tl-row"><strong>2018–22</strong><span>预训练模型的天下：BERT、GPT 都在这几年迭代。</span></div>
       <div class="rm-tl-row"><strong>2022底</strong><span>ChatGPT 点燃 LLM（大语言模型）时代，创下全球注册最快破亿的纪录。</span></div>
     </div>
-    <div class="rm-callout rm-callout-teal">
-      <strong>简历分界线</strong>：4 年以下经验，不懂预训练那段影响不大；4 年以上（尤其写 7、8 年经验）必须把 BERT、GPT 这段补上——那是你经历过的年代。
-    </div>
   </section>
 
   <!-- LLM-02 -->
@@ -411,7 +404,6 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
       </div>
       <div class="rm-callout" id="rm-moe-log" style="margin-top:12px;">点一个问题，看编排者怎么分活。（专家规模讲师只说「几 B」，未给具体数；问句为演示示例。）</div>
     </div>
-    <p>orchestrator 做意图识别、任务分配，只触发对应那部分参数——讲师说项目里也有这个角色。微调技术从那时火到现在，必须学，后面内容有关联。</p>
   </section>
 
   <!-- LLM-03 -->
