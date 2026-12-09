@@ -15,7 +15,7 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
   <section class="rm-hero" aria-labelledby="rm-title">
     <p class="eyebrow">Review · 从机器学习到大语言模型</p>
     <h1 id="rm-title">人工智能四大阶段复习地图</h1>
-    <p class="rm-subtitle">一节课串起四个阶段：每个阶段记什么、忘什么，这一页划完。</p>
+    <p class="rm-subtitle">一页串起从机器学习到大语言模型的四个核心阶段：脉络、演进与关键取舍。</p>
     <ol class="rm-stage-list">
       <li class="rm-stage-item">
         <span class="rm-num">01</span>
@@ -44,7 +44,7 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
   <div class="rm-part-header">
     <span class="rm-part-tag">PART 1</span>
     <h2>阶段①②：机器学习与深度学习</h2>
-    <p class="rm-part-sub">哪些必须会、哪些该忘就忘——先把底子划出来</p>
+    <p class="rm-part-sub">从传统分类与集成学习，到神经网络与反向传播的核心脉络</p>
   </div>
 
   <!-- ML-01 -->
@@ -55,16 +55,13 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
     <div class="rm-flow">
       <div class="rm-node"><strong>KNN · K近邻</strong><span>按最近的邻居判（一人说了算）</span></div>
       <span class="rm-arrow" aria-hidden="true">↓</span>
-      <div class="rm-flow-branch">
-        <div class="rm-node rm-node-muted"><strong>逻辑回归</strong><span>因时长拿掉</span></div>
-        <div class="rm-node"><strong>决策树</strong><span>集成学习的底层</span></div>
-      </div>
+      <div class="rm-node"><strong>决策树</strong><span>集成学习的底层</span></div>
       <span class="rm-arrow" aria-hidden="true">↓</span>
       <div class="rm-node"><strong>集成学习</strong><span>多棵树投票定案</span></div>
       <span class="rm-arrow" aria-hidden="true">↓</span>
       <div class="rm-node rm-node-teal"><strong>随机森林</strong><span>bagging 思想</span></div>
     </div>
-    <p>课程大纲是讲师自己定的：逻辑回归等因时长拿掉。集成学习底层全是树，决策树是必经一站；bagging、boosting 两种思想里只走 bagging，长成随机森林，boosting 不聊。</p>
+    <p>集成学习底层以决策树为核心；在 bagging 与 boosting 两种思路中，bagging 通过多棵树并行投票降低方差，典型代表即随机森林。</p>
 
     <div class="rm-demo" id="demo-bagging">
       <div class="rm-demo-head">
@@ -86,7 +83,7 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
   <section class="rm-card" aria-labelledby="ml-02">
     <p class="rm-card-code">ML-02 · Scope</p>
     <h3 id="ml-02">无监督很难遇上，日常主攻分类</h3>
-    <p>讲师划的两件事之一：把算法归类数清楚——回归几个、分类几个、聚类几个。日常就三类：</p>
+    <p>传统机器学习算法按任务形态主要分为三类：</p>
     <div class="rm-grid-3">
       <div class="rm-mini-card">
         <h4>回归</h4>
@@ -118,7 +115,7 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
   <section class="rm-card" aria-labelledby="ml-03">
     <p class="rm-card-code">ML-03 · Metrics</p>
     <h3 id="ml-03">评估指标两组，混淆矩阵自查</h3>
-    <p>两件事之二：评估指标。回归和分类各背一组：</p>
+    <p>回归与分类各有核心评估指标：</p>
     <div class="rm-grid-2">
       <div class="rm-mini-card">
         <h4>回归怎么评</h4>
@@ -154,7 +151,7 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
         <p id="rm-matrix-formula" style="margin-top:8px;font-size:.84rem;color:var(--rm-teal);display:none;">精确率 Precision = TP ÷ (TP + FP)；召回率 Recall = TP ÷ (TP + FN)</p>
       </div>
     </div>
-    <div class="rm-callout">讲师刻意不带过：第一行第一列、第二列各是啥，精确率用哪格除哪格——先自己想一遍，再点卡片核对。</div>
+    <div class="rm-callout">自查要点：先默想四格对应关系与精确率、召回率公式，再点击单元格或按钮核对。</div>
   </section>
 
   <!-- DL-01 -->
@@ -167,7 +164,7 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
       <span class="rm-pill rm-pill-accent">损失函数</span>
       <span class="rm-pill rm-pill-accent">反向传播</span>
     </div>
-    <div class="rm-callout">就这仨，其他内容该忘就忘。课程顺序：先学框架 <strong>PyTorch</strong>，再学 <strong>ANN（人工神经网络）</strong>。</div>
+    <div class="rm-callout">工程实践通常基于 <strong>PyTorch</strong> 实现 <strong>ANN（人工神经网络）</strong>，掌握前向传播、损失函数与反向传播即可跑通训练闭环。</div>
     <div class="rm-svg-wrap" aria-label="ANN 前向全连与本层隔离示意图">
       <svg viewBox="0 0 420 175" width="420" height="175" fill="none" xmlns="http://www.w3.org/2000/svg">
         <g stroke="currentColor" stroke-opacity="0.25" stroke-width="1.2">
@@ -188,8 +185,8 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
         <text x="330" y="162" fill="var(--ink)" font-size="12" text-anchor="middle">输出层</text>
       </svg>
     </div>
-    <p>「参数量怎么算」是点名要求——规则就是图上两条：<strong>前向全连、本层隔离</strong>。</p>
-    <div class="rm-callout">隐藏层的威力：24 维丢进去，直接怼到 1024 维。效果更好，怎么提升的不用知道。</div>
+    <p>全连接层参数量的计算规则可归纳为两条：<strong>前向全连、本层隔离</strong>。</p>
+    <div class="rm-callout">隐藏层可将低维输入特征（如 24 维）映射到高维表示空间（如 1024 维），自动学习非线性特征组合。</div>
     <div class="rm-grid-2">
       <div class="rm-mini-card">
         <h4>ANN → RNN · 处理序列</h4>
@@ -206,7 +203,7 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
   <div class="rm-part-header">
     <span class="rm-part-tag">PART 2</span>
     <h2>序列模型这条线</h2>
-    <p class="rm-part-sub">RNN 卡在哪、LSTM/GRU 修到哪——这一段都要写进简历</p>
+    <p class="rm-part-sub">RNN 的瓶颈与 LSTM / GRU 的演进脉络</p>
   </div>
 
   <!-- NLP-01 -->
@@ -227,7 +224,6 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
     </div>
     <p style="text-align:center;font-size:.86rem;">所有大模型，一个算一个，全是这一套（词嵌入 → 模型处理 → 转回人话）</p>
     <p>顶多是词嵌入公式不同：<code>one-hot</code>、<code>word2vec</code>、<code>CBOW</code>、<code>skip-gram</code> 都属于这一步的复习范围。</p>
-    <div class="rm-callout rm-callout-accent">从这里开始的内容，都要写进简历。</div>
   </section>
 
   <!-- RNN-01 -->
@@ -250,7 +246,7 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
       </svg>
     </div>
     <p>循环层逐个时间步处理：进两样（本次输入＋上次隐藏状态），出两样（本次输出＋本次隐藏状态）。</p>
-    <div class="rm-callout">循环层参数确切说 <strong>12 个</strong>；因为隐藏层维度都一样，要求背下来的是 <strong>9 个</strong>。</div>
+    <div class="rm-callout">循环层逐时间步共享权重参数，需重点区分输入维度、隐藏层维度与时间步长度。</div>
 
     <div class="rm-demo" id="demo-shape">
       <div class="rm-demo-head">
@@ -264,7 +260,7 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
       <p style="margin:12px 0 0;color:var(--muted);font:500 .83rem/1.5 var(--mono);"># 示例：一批 3 个句子，每句 10 个词，每词 24 维</p>
       <div class="rm-shape-boxes" id="rm-shape-boxes"></div>
       <div class="rm-code-line" id="rm-shape-code">input.shape → torch.Size([10, 3, 24])</div>
-      <p id="rm-shape-note" style="margin:10px 0 0;color:var(--muted);font-size:.88rem;">默认：序列在前、批次在后，第三维是词向量维度。讲师说这个顺序「看着难受」，但默认值就是它。</p>
+      <p id="rm-shape-note" style="margin:10px 0 0;color:var(--muted);font-size:.88rem;">默认（batch_first=False）：序列长度在前、批次大小在后，第三维为词向量维度。</p>
     </div>
   </section>
 
@@ -283,18 +279,17 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
         <p>离得远的信息就忘了，长序列效果差。</p>
       </div>
     </div>
-    <div class="rm-callout">讲师的比喻：让你背下这十几年每天每件事，不可能；但回想「过电影」式的大事却想得起来——想要的就是<strong>跨时间步的记忆</strong>。</div>
+    <div class="rm-callout">类比理解：人无法记住十几年里每天的琐事，但能记住关键节点——序列模型需要的正是<strong>跨时间步的长期记忆</strong>。</div>
     <div class="rm-grid-2">
       <div class="rm-mini-card">
         <h4>LSTM 单元：三门一状态</h4>
-        <p>输入门 · 遗忘门 · 输出门 ＋ 细胞状态（≈ 日记本）。逐时间步照常传输，重要知识写进「日记本」带走。</p>
+        <p>输入门 · 遗忘门 · 输出门 ＋ 细胞状态（≈ 日记本）。逐时间步照常传输，重要信息写入细胞状态跨步保留。</p>
       </div>
       <div class="rm-mini-card">
         <h4>变体与增强</h4>
-        <p>长序列有建树（超长依旧做不了）；GRU 用简化结构办成类似的事（后面要用）；性能再加双向：Bi-LSTM / Bi-GRU。</p>
+        <p>长序列建模有明显改善（超长序列仍有局限）；GRU 以更精简的门控结构实现类似效果；结合双向结构即 Bi-LSTM / Bi-GRU。</p>
       </div>
     </div>
-    <div class="rm-callout rm-callout-accent">没解决的问题：还是只能串行，一个步一个步算，效率慢——这就是后面课程要学的知识点（Transformer）。</div>
   </section>
 
   <!-- PART 3 -->
@@ -325,7 +320,6 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
       <span class="rm-pill">用法② 自动模型</span>
       <span class="rm-pill">用法③ 具体模型</span>
     </div>
-    <p style="font-size:.86rem;">加载模型、分词器的具体写法，课上略过。</p>
   </section>
 
   <!-- LLM-01 -->
@@ -348,7 +342,7 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
     </div>
     <p style="font-size:.82rem;">条长非等比 · 只看数量级。科学家发现参数量越多模型越强，于是疯了一样堆参数。</p>
     <div class="rm-timeline">
-      <div class="rm-tl-row"><strong>2017</strong><span>谷歌论文《Attention is all you need》提出注意力机制——后面会讲。</span></div>
+      <div class="rm-tl-row"><strong>2017</strong><span>谷歌论文《Attention is all you need》提出注意力机制，打破序列串行计算瓶颈。</span></div>
       <div class="rm-tl-row"><strong>2018–22</strong><span>预训练模型的天下：BERT、GPT 都在这几年迭代。</span></div>
       <div class="rm-tl-row"><strong>2022底</strong><span>ChatGPT 点燃 LLM（大语言模型）时代，创下全球注册最快破亿的纪录。</span></div>
     </div>
@@ -358,8 +352,7 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
   <section class="rm-card" aria-labelledby="llm-02">
     <p class="rm-card-code">LLM-02 · Cost</p>
     <h3 id="llm-02">DeepSeek：两招把成本打下来</h3>
-    <div class="rm-callout">课堂插叙：2024 年底 DeepSeek 作为「国运模型」起势，美股市值蒸发 3000 多亿。讲师春晚看到宇树科技机器人，预感要火，连夜备好课件，第二天拜年电话里和领导对上了。他还笑称：这就是「把价格打下来了」。</div>
-    <p>以前调模型全靠全量微调，烧钱：6B 模型约 72＋4＝76GB，也就 80G 上下。照此算 671B，要的显卡数量「不扯淡吗」。后来两条思路把成本降下来：</p>
+    <p>全量微调显存开销极高：以 6B 模型为例，训练显存约需 76–80 GB；若扩展至 671B，全量微调的算力与显存成本难以承受。业界主要通过两条思路降本：</p>
     <div class="rm-grid-2">
       <div class="rm-mini-card">
         <h4>思路一 · 少调参数</h4>
@@ -402,7 +395,7 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
         <button type="button" class="rm-btn-sm" data-q="chem">水的分子式是什么？</button>
         <button type="button" class="rm-btn-sm" data-q="lit">写一句春天的诗</button>
       </div>
-      <div class="rm-callout" id="rm-moe-log" style="margin-top:12px;">点一个问题，看编排者怎么分活。（专家规模讲师只说「几 B」，未给具体数；问句为演示示例。）</div>
+      <div class="rm-callout" id="rm-moe-log" style="margin-top:12px;">点选一个示例问题，观察编排者如何按意图激活对应专家子网络。</div>
     </div>
   </section>
 
@@ -410,23 +403,23 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
   <section class="rm-card" aria-labelledby="llm-03">
     <p class="rm-card-code">LLM-03 · Risks</p>
     <h3 id="llm-03">大模型四个问题，两条解法</h3>
-    <p>大语言模型时代有四个问题，面试会问：</p>
+    <p>大语言模型在实际落地中面临四个典型挑战：</p>
     <div class="rm-grid-2">
       <div class="rm-mini-card"><h4>① 专业领域知识缺乏</h4></div>
       <div class="rm-mini-card"><h4>② 消息过时</h4></div>
       <div class="rm-mini-card"><h4>③ 幻觉</h4></div>
       <div class="rm-mini-card"><h4>④ 数据安全</h4></div>
     </div>
-    <div class="rm-callout">讲师点名：很多问题都出在<strong>幻觉</strong>这一块。</div>
-    <p>为了解决这些问题，有两条方案路线：</p>
+    <div class="rm-callout">其中，<strong>幻觉</strong>是生产落地中最常见、也最需要工程护栏重点约束的问题。</div>
+    <p>为了解决这些问题，主要有两条工程路线：</p>
     <div class="rm-grid-2">
       <div class="rm-mini-card" style="border-color:var(--rm-teal);">
-        <h4>方案一 · IG（RAG 路线）</h4>
-        <p>录音原词记作「IG」；讲师确认它先出现。</p>
+        <h4>方案一 · RAG（检索增强生成）</h4>
+        <p>通过外挂知识库检索实时与领域证据，缓解知识缺失、时效滞后与幻觉问题。</p>
       </div>
       <div class="rm-mini-card">
         <h4>方案二 · 微调</h4>
-        <p>用领域数据定向调整模型参数。</p>
+        <p>用领域数据定向调整模型参数，固化特定风格与任务能力。</p>
       </div>
     </div>
   </section>
@@ -527,8 +520,8 @@ description: "从机器学习、深度学习、预训练到大语言模型的四
     }
     if (shapeNote) {
       shapeNote.textContent = batchFirst
-        ? 'batch_first=True：批次在前、序列在后，第三维仍是词向量维度——平时写代码最顺手的顺序。'
-        : '默认：序列在前、批次在后，第三维是词向量维度。讲师说这个顺序「看着难受」，但默认值就是它。';
+        ? 'batch_first=True：批次在前、序列在后，第三维仍是词向量维度，平时写代码最顺手。'
+        : '默认（batch_first=False）：序列长度在前、批次大小在后，第三维为词向量维度。';
     }
   }
   shapeBtns.forEach((btn) => {
