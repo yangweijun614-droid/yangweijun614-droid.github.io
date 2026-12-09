@@ -127,7 +127,7 @@ description: "Ethan Yang 的个人作品集与技术博客，聚焦 AI 应用工
       <p class="work-type">复习地图 · 交互笔记</p>
       <div>
         <h3><a href="{{ '/notes/ai-four-stages-review/' | relative_url }}">人工智能四大阶段复习地图（机器学习 → 大语言模型）</a></h3>
-        <p>一页串起机器学习、深度学习、预训练与 LLM 核心主线，内置集成投票、RNN 输入形状与 MoE 路由交互演示及 10 页原版 PDF。</p>
+        <p>一页串起机器学习、深度学习、预训练与 LLM 核心主线，内置集成投票、混淆矩阵自查、RNN 输入形状与 MoE 路由交互演示。</p>
       </div>
     </article>
     <article class="work-row">

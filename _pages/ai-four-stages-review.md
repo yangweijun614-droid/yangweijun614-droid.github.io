@@ -3,13 +3,12 @@ title: "人工智能四大阶段复习地图"
 permalink: /notes/ai-four-stages-review/
 portfolio_landing: true
 extra_css: /assets/css/review-map.css
-description: "从机器学习、深度学习、预训练到大语言模型的四大阶段复习地图，附交互式集成投票、RNN 张量形状切换与 MoE 混合专家演示及原版 PDF 下载。"
+description: "从机器学习、深度学习、预训练到大语言模型的四大阶段复习地图，附交互式集成投票、混淆矩阵自查、RNN 张量形状切换与 MoE 混合专家演示。"
 ---
 
 <div class="rm-page">
   <div class="rm-topbar">
     <a class="rm-back" href="{{ '/notes/' | relative_url }}">← 返回文章列表</a>
-    <a class="rm-btn-sm" href="{{ '/assets/pdfs/ai-four-stages-review-map.pdf' | relative_url }}">下载原版 PDF（10 页 · 1.0 MB）↗</a>
   </div>
 
   <section class="rm-hero" aria-labelledby="rm-title">

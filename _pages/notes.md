@@ -9,7 +9,7 @@ permalink: /notes/
 
 一页串起机器学习、深度学习、预训练与大语言模型四个阶段的复习主线，明确每个阶段「记什么、忘什么」，内置 **Bagging 集成投票**、**RNN `batch_first` 张量形状切换**、**混淆矩阵自查** 与 **MoE 混合专家路由** 交互演示。
 
-[打开交互版复习地图]({{ '/notes/ai-four-stages-review/' | relative_url }}) · [下载原版 PDF（10 页，1.0 MB）]({{ '/assets/pdfs/ai-four-stages-review-map.pdf' | relative_url }})
+[打开交互版复习地图]({{ '/notes/ai-four-stages-review/' | relative_url }})
 
 <h2 id="hello-agents">Hello-Agents · 从零开始构建智能体</h2>
 
