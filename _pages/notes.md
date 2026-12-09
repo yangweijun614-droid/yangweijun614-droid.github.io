@@ -5,6 +5,12 @@ permalink: /notes/
 
 <p class="page-intro">收录技术阅读索引与项目工程复盘，记录 RAG 评测、Agent 编排及独立产品开发中的实践取舍。</p>
 
+<h2 id="ai-four-stages-review">人工智能四大阶段复习地图（机器学习 → 大语言模型）</h2>
+
+一页串起机器学习、深度学习、预训练与大语言模型四个阶段的复习主线，明确每个阶段「记什么、忘什么」，内置 **Bagging 集成投票**、**RNN `batch_first` 张量形状切换**、**混淆矩阵自查** 与 **MoE 混合专家路由** 交互演示。
+
+[打开交互版复习地图]({{ '/notes/ai-four-stages-review/' | relative_url }}) · [下载原版 PDF（10 页，1.0 MB）]({{ '/assets/pdfs/ai-four-stages-review-map.pdf' | relative_url }})
+
 <h2 id="hello-agents">Hello-Agents · 从零开始构建智能体</h2>
 
 Datawhale 的开源中文教程。这份阅读索引对应 **V1.0.3**，页码按该版 PDF 标注。
