@@ -11,7 +11,9 @@ permalink: /notes/
 
 Ethan Yang 的叙述性文献综述与研究设计。梳理情景记忆读取、长期储存和跨脑写入的现有证据，并讨论如何验证未来的研究设想。
 
-[下载论文（Word）]({{ '/assets/documents/brain-computer-interface-memory.docx' | relative_url }})
+[中文版（Word）]({{ '/assets/documents/brain-computer-interface-memory.docx' | relative_url }}) · [英文稿（Word）]({{ '/assets/documents/episodic-memory-decoding-en.docx' | relative_url }})
+
+英文稿题名 *What Does a Brain–Computer Interface Read During Episodic Recall?*
 
 ### 动态算力路由（Model Router）与小模型蒸馏架构方案
 
