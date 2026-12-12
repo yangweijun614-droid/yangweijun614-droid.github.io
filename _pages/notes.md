@@ -5,6 +5,20 @@ permalink: /notes/
 
 <p class="page-intro">收录技术阅读索引与项目工程复盘，记录 RAG 评测、Agent 编排及独立产品开发中的实践取舍。</p>
 
+<h2 id="original-writing">原创文章</h2>
+
+### 脑机接口与人类一生记忆的储存和迁移
+
+Ethan Yang 的叙述性文献综述与研究设计。梳理情景记忆读取、长期储存和跨脑写入的现有证据，并讨论如何验证未来的研究设想。
+
+[下载论文（Word）]({{ '/assets/documents/brain-computer-interface-memory.docx' | relative_url }})
+
+### 动态算力路由（Model Router）与小模型蒸馏架构方案
+
+Ethan Yang 的架构方案。讨论语义缓存、模型路由和小模型蒸馏如何分担推理流量，并给出成本估算、部署步骤和监控指标。
+
+[阅读全文]({{ '/notes/model-router-distillation/' | relative_url }})
+
 <h2 id="ai-four-stages-review">人工智能四大阶段复习地图（机器学习 → 大语言模型）</h2>
 
 一页串起机器学习、深度学习、预训练与大语言模型四个阶段的复习主线，明确每个阶段「记什么、忘什么」，内置 **Bagging 集成投票**、**RNN `batch_first` 张量形状切换**、**混淆矩阵自查** 与 **MoE 混合专家路由** 交互演示。
