@@ -3,6 +3,18 @@
   const skip = cover.querySelector('button');
   const replay = document.querySelector('#replay');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const preference = 'ethan-intro-autoplay';
+  const url = new URL(location.href);
+  const enable = url.searchParams.get('intro') === 'on';
+  let autoplay = !reduced.matches;
+  try {
+    const saved = localStorage.getItem(preference);
+    if (saved !== null) autoplay = saved === 'on';
+  } catch {}
+  function setAutoplay(value) {
+    autoplay = value;
+    try { localStorage.setItem(preference, value ? 'on' : 'off'); } catch {}
+  }
   const drawing = cover.querySelector('canvas');
   const ctx = drawing.getContext('2d');
   const title = 'Ethan Yang';
@@ -60,7 +72,7 @@
   function draw(now) {
     if (start === null) start = now;
     const t = (elapsed + Math.max(0, now-start))/1000;
-    if (t>=duration/1000 || reduced.matches) return finish();
+    if (t>=duration/1000) return finish();
     const exit = smooth(t-4);
     cover.style.opacity = 1-exit;
     ctx.clearRect(-w/2,-h/2,w,h);
@@ -126,7 +138,7 @@
     frame = requestAnimationFrame(draw);
   }
   function play(manual) {
-    if (!ctx || reduced.matches || !cover.hidden) return;
+    if (!ctx || !cover.hidden) return;
     returnTo = manual ? replay : null;
     cover.hidden=false;
     cover.style.opacity=1;
@@ -138,14 +150,34 @@
     skip.focus({preventScroll:true});
     resize();
   }
-  if (ctx) replay.hidden = false;
+  if (ctx) {
+    if (enable) {
+      setAutoplay(true);
+      url.searchParams.delete('intro');
+      try { history.replaceState(history.state, '', url.href); } catch {}
+    }
+    replay.hidden = false;
+    replay.style.display = 'inline-flex';
+    const label = document.createElement('label');
+    const toggle = document.createElement('input');
+    toggle.type = 'checkbox';
+    toggle.checked = autoplay;
+    toggle.style.accentColor = 'var(--accent)';
+    label.style.cssText = 'display:inline-flex;align-items:center;gap:5px;cursor:pointer';
+    label.append(toggle, '自动播放开场');
+    replay.after(label);
+    toggle.onchange = () => {
+      setAutoplay(toggle.checked);
+      if (autoplay) play(true);
+    };
+  }
   skip.onclick=finish;
   replay.onclick=()=>play(true);
   document.addEventListener('keydown',event=>{
     if (!cover.hidden && event.key==='Escape') finish();
   });
   window.addEventListener('pagehide',finish);
-  let pending = !location.hash || performance.getEntriesByType('navigation')[0]?.type === 'reload';
+  let pending = autoplay && (enable || !location.hash || performance.getEntriesByType('navigation')[0]?.type === 'reload');
   function visibilityChanged() {
     if (document.hidden) {
       if (!cover.hidden) {
