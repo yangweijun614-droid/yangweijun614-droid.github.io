@@ -2,16 +2,16 @@
 title: "首页"
 permalink: /
 portfolio_landing: true
+home_intro: true
+extra_css: /assets/css/home-intro.css
 description: "Ethan Yang 的个人作品集与技术博客，聚焦 AI 应用工程、RAG/Agent 评测与独立 iOS 产品开发。"
 ---
 
 <section class="identity identity-with-portrait" aria-labelledby="profile-title">
   <div class="identity-copy">
-    <p class="eyebrow">AI Engineering · Portfolio &amp; Notes</p>
+    <p class="eyebrow">AI Engineer  /  Independent Developer</p>
     <h1 id="profile-title">{{ site.name }}</h1>
-    <p class="identity-summary">AI 应用开发工程师 &amp; 独立产品开发者。专注中文 RAG、Agent 编排与可复现评测，同时从零打磨原生 iOS 教练工具。</p>
-    <p class="status-now"><span class="status-label">Now</span>正在打磨《砺速 Coach》真机体验，并推进 SearchAtlas 无答案拒答评测与工程复盘。</p>
-    <p class="profile-location" lang="en"><span>Beijing</span> · China</p>
+    <p class="identity-summary">我做中文知识库问答和智能体评测，也在为健身教练开发一款离线使用的 iPhone 应用。</p>
     <div class="actions">
       <a class="button button-primary" href="#featured-work">浏览代表作</a>
       <a class="button" href="mailto:yangweijun614@gmail.com">发送邮件</a>
@@ -19,16 +19,17 @@ description: "Ethan Yang 的个人作品集与技术博客，聚焦 AI 应用工
     <nav class="profile-links" aria-label="外部与专题链接">
       <a href="https://github.com/{{ site.author.github }}">GitHub ↗</a>
       <a href="{{ '/architecture/' | relative_url }}">架构与权限设计</a>
+      <a href="{{ '/cv/' | relative_url }}">关于我 ↗</a>
+      <button type="button" id="replay" hidden>↻ 重播开场</button>
     </nav>
   </div>
-  <img class="profile-portrait" src="{{ '/images/ethan-yang-portrait.jpg' | relative_url }}" alt="Ethan Yang 的个人照片" width="800" height="800" fetchpriority="high" decoding="async">
+  <div class="orbit">
+    <img class="profile-portrait" src="{{ '/images/ethan-yang-portrait.jpg' | relative_url }}" alt="Ethan Yang 的个人照片" width="800" height="800" fetchpriority="high" decoding="async">
+    <span>BEIJING · CHINA</span>
+  </div>
 </section>
 
-<section class="profile-card" aria-labelledby="profile-story">
-  <h2 id="profile-story">从用户的一句话，到系统的下一步</h2>
-  <p>“我想退款”和“退款到哪了”只差几个字，客服系统却要走两条流程。我在中文电商客服项目里带队做意图识别，也做了一个政务门户，让用户填过的办事资料能接着用在下一轮问答里。</p>
-  <p>我也关心系统答错时能否找到原因。在 SearchAtlas 里，我把检索到的条款和回答里的引用逐条对照，区分是没找到依据，还是找到了却用错了。</p>
-</section>
+<p class="status-now"><span class="status-label">Now</span>正在打磨《砺速 Coach》真机体验，并推进 SearchAtlas 无答案拒答评测与工程复盘。</p>
 
 <section class="editorial-section" id="featured-work" aria-labelledby="featured-title">
   <div class="section-heading">
@@ -37,6 +38,7 @@ description: "Ethan Yang 的个人作品集与技术博客，聚焦 AI 应用工
   </div>
   <div class="featured-grid">
     <article class="featured-card">
+      <canvas class="cover-art" width="1000" height="340" hidden aria-hidden="true"></canvas>
       <div class="card-top">
         <p class="work-type">自研产品 · iOS</p>
         <span class="card-metric">离线原生 · v0.13</span>
@@ -50,6 +52,7 @@ description: "Ethan Yang 的个人作品集与技术博客，聚焦 AI 应用工
       </ul>
     </article>
     <article class="featured-card">
+      <canvas class="cover-art" width="1000" height="340" hidden aria-hidden="true"></canvas>
       <div class="card-top">
         <p class="work-type">代表作 · 检索评测</p>
         <span class="card-metric">Top-5 召回 98.82%</span>
@@ -63,6 +66,12 @@ description: "Ethan Yang 的个人作品集与技术博客，聚焦 AI 应用工
       </ul>
     </article>
   </div>
+</section>
+
+<section class="profile-card" aria-labelledby="profile-story">
+  <h2 id="profile-story">从用户的一句话，到系统的下一步</h2>
+  <p>“我想退款”和“退款到哪了”只差几个字，客服系统却要走两条流程。我在中文电商客服项目里带队做意图识别，也做了一个政务门户，让用户填过的办事资料能接着用在下一轮问答里。</p>
+  <p>我也关心系统答错时能否找到原因。在 SearchAtlas 里，我把检索到的条款和回答里的引用逐条对照，区分是没找到依据，还是找到了却用错了。</p>
 </section>
 
 <section class="editorial-section" aria-labelledby="engineering-title">
@@ -123,6 +132,13 @@ description: "Ethan Yang 的个人作品集与技术博客，聚焦 AI 应用工
     <a href="{{ '/notes/' | relative_url }}">全部文章 <span aria-hidden="true">↗</span></a>
   </div>
   <div class="work-list article-list">
+    <article class="work-row">
+      <p class="work-type">原创文章</p>
+      <div>
+        <h3><a href="{{ '/notes/#original-writing' | relative_url }}">脑机接口与人类一生记忆的储存和迁移</a></h3>
+        <p>关于情景记忆读取、长期储存与跨脑写入的文献综述及研究设计，含中英文稿。</p>
+      </div>
+    </article>
     <article class="work-row">
       <p class="work-type">复习地图 · 交互笔记</p>
       <div>

@@ -71,6 +71,13 @@
       <a href="https://github.com/{{ site.author.github }}">GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </footer>
+  {% if page.home_intro %}
+  <div id="arrival" hidden role="dialog" aria-modal="true" aria-label="Ethan Yang 开场动画">
+    <canvas aria-hidden="true"></canvas>
+    <button type="button">跳过开场 <span aria-hidden="true">↗</span></button>
+  </div>
+  <script>{% include home-intro.js %}</script>
+  {% endif %}
   {% if content contains 'language-mermaid' %}
   <script type="module">
     import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
