@@ -6,7 +6,8 @@
   const drawing = cover.querySelector('canvas');
   const ctx = drawing.getContext('2d');
   const title = 'Ethan Yang';
-  const key = 'ethan-arrival-v1';
+  const duration = 5000;
+  let elapsed = 0;
   const content = [...document.querySelectorAll('body > :is(header,main,footer,.skip-link)')];
   let returnTo, frame, failsafe, start, w, h, radius, typeSize, targets;
   const clamp = t => Math.max(0, Math.min(1, t));
@@ -57,9 +58,10 @@
     if (returnTo) returnTo.focus({preventScroll:true});
   }
   function draw(now) {
-    const t = (now-start)/1000;
-    if (t>=2.75 || reduced.matches) return finish();
-    const exit = smooth((t-2.06)/.68);
+    if (start === null) start = now;
+    const t = (elapsed + Math.max(0, now-start))/1000;
+    if (t>=duration/1000 || reduced.matches) return finish();
+    const exit = smooth(t-4);
     cover.style.opacity = 1-exit;
     ctx.clearRect(-w/2,-h/2,w,h);
     ctx.save();
@@ -71,7 +73,7 @@
       const f = 1+z*t*.047;
       ctx.fillRect((x-.5)*w*f,(y-.5)*h*f,.5+z,.5+z);
     }
-    const arrive = smooth(t/1.35);
+    const arrive = smooth(t/2.6);
     const r = radius*(.85+arrive*.15);
     ctx.globalAlpha = .9;
     const aura = ctx.createRadialGradient(0,0,0,0,0,r*1.7);
@@ -98,11 +100,11 @@
       ctx.fillRect(r*1.08,0,i%10?3:9,1);
     }
     ctx.restore();
-    const reveal = smooth((t-1.03)/.52);
+    const reveal = smooth((t-2.15)/.8);
     ctx.fillStyle = '#ffb769';
     ctx.globalAlpha = 1-reveal*.83;
     for (const [x,y,a,z] of targets) {
-      const factor = smooth((t-z*.38)/1.04);
+      const factor = smooth((t-z*.65)/2.1);
       const angle = a+(1-factor)*1.25+t*.18;
       const distance = r*(.86+z*.64);
       const px = x*factor+Math.cos(angle)*distance*(1-factor);
@@ -118,6 +120,11 @@
     ctx.restore();
     frame=requestAnimationFrame(draw);
   }
+  function resume() {
+    start = null;
+    failsafe = setTimeout(finish, duration - elapsed + 1000);
+    frame = requestAnimationFrame(draw);
+  }
   function play(manual) {
     if (!ctx || reduced.matches || !cover.hidden) return;
     returnTo = manual ? replay : null;
@@ -125,13 +132,11 @@
     cover.style.opacity=1;
     document.documentElement.classList.add('arriving');
     content.forEach(el => el.inert=true);
-    failsafe=setTimeout(finish,3400);
+    elapsed = 0;
+    resume();
     window.addEventListener('resize',resize);
     skip.focus({preventScroll:true});
     resize();
-    start=performance.now();
-    frame=requestAnimationFrame(draw);
-    try { sessionStorage.setItem(key,'1'); } catch {}
   }
   if (ctx) replay.hidden = false;
   skip.onclick=finish;
@@ -140,9 +145,23 @@
     if (!cover.hidden && event.key==='Escape') finish();
   });
   window.addEventListener('pagehide',finish);
-  let seen=false;
-  try { seen=sessionStorage.getItem(key)==='1'; } catch {}
-  if (!seen && !location.hash) play(false);
+  let pending = !location.hash || performance.getEntriesByType('navigation')[0]?.type === 'reload';
+  function visibilityChanged() {
+    if (document.hidden) {
+      if (!cover.hidden) {
+        cancelAnimationFrame(frame);
+        clearTimeout(failsafe);
+        if (start !== null) elapsed += performance.now() - start;
+      }
+    } else if (pending) {
+      pending = false;
+      play(false);
+    } else if (!cover.hidden) {
+      resume();
+    }
+  }
+  document.addEventListener('visibilitychange', visibilityChanged);
+  visibilityChanged();
 })();
 
 
